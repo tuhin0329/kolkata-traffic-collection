@@ -63732,3 +63732,134 @@ Session complete! Saving to Excel...
 [6/12/2026, 19:27:13] 📊 Excel saved (styled & formatted): /home/runner/work/kolkata-traffic-collection/kolkata-traffic-collection/output/excel/Kolkata_Traffic_Data_2026-12-06.xlsx
 [6/12/2026, 19:27:13] 
 🔍 Automatically triggering daily verification audit...
+[7/12/2026, 24:23:44] 
+════════════════════════════════════════════════════════════
+[7/12/2026, 24:23:44] STARTING FETCH SESSION: manual
+[7/12/2026, 24:23:44] Time (IST): 7/12/2026, 24:23:44
+[7/12/2026, 24:23:44] Routes: 40
+[7/12/2026, 24:23:44] ════════════════════════════════════════════════════════════
+[7/12/2026, 24:23:45] [1/40] DH Road
+[7/12/2026, 24:23:54]   🚙 Car: 42 min (42 min) | dist: 18.8 km | traffic: Good
+[7/12/2026, 24:23:54]   🛵 Bike: 36 min (36 min) | dist: 18.8 km
+[7/12/2026, 24:23:55] [2/40] B T Road
+[7/12/2026, 24:24:04]   🚙 Car: 12 min (12 min) | dist: 6.0 km | traffic: Good
+[7/12/2026, 24:24:04]   🛵 Bike: 11 min (11 min) | dist: 6.0 km
+[7/12/2026, 24:24:05] [3/40] B T Road
+[7/12/2026, 24:24:13]   🚙 Car: 17 min (17 min) | dist: 12.3 km | traffic: Unknown
+[7/12/2026, 24:24:13]   🛵 Bike: 19 min (19 min) | dist: 12.3 km
+[7/12/2026, 24:24:14] [4/40] VIP Road
+[7/12/2026, 24:24:23]   🚙 Car: 23 min (23 min) | dist: 13.8 km | traffic: Good
+[7/12/2026, 24:24:23]   🛵 Bike: 22 min (22 min) | dist: 12.4 km
+[7/12/2026, 24:24:24] [5/40] Jessore Road
+[7/12/2026, 24:24:33]   🚙 Car: 23 min (23 min) | dist: 11.3 km | traffic: Unknown
+[7/12/2026, 24:24:33]   🛵 Bike: 20 min (20 min) | dist: 11.3 km
+[7/12/2026, 24:24:33] [6/40] Airport Road
+[7/12/2026, 24:24:42]   🚙 Car: 9 min (9 min) | dist: 4.8 km | traffic: Unknown
+[7/12/2026, 24:24:42]   🛵 Bike: 9 min (9 min) | dist: 4.8 km
+[7/12/2026, 24:24:43] [7/40] APC Bose Rd
+[7/12/2026, 24:24:52]   🚙 Car: 25 min (25 min) | dist: 9.6 km | traffic: Unknown
+[7/12/2026, 24:24:52]   🛵 Bike: 21 min (21 min) | dist: 9.1 km
+[7/12/2026, 24:24:53] [8/40] Bidhan Sarani
+[7/12/2026, 24:25:02]   🚙 Car: 13 min (13 min) | dist: 6.0 km | traffic: Good
+[7/12/2026, 24:25:02]   🛵 Bike: 13 min (13 min) | dist: 6.0 km
+[7/12/2026, 24:25:02] [9/40] Central Avenue (C R Avenue)
+[7/12/2026, 24:25:11]   🚙 Car: 14 min (14 min) | dist: 5.0 km | traffic: Good
+[7/12/2026, 24:25:11]   🛵 Bike: 12 min (12 min) | dist: 5.0 km
+[7/12/2026, 24:25:12] [10/40] S N Banerjee Road
+[7/12/2026, 24:25:21]   🚙 Car: 7 min (7 min) | dist: 2.5 km | traffic: Good
+[7/12/2026, 24:25:21]   🛵 Bike: 6 min (6 min) | dist: 2.5 km
+[7/12/2026, 24:25:22] [11/40] M G Road
+[7/12/2026, 24:25:30]   🚙 Car: 10 min (10 min) | dist: 4.4 km | traffic: Unknown
+[7/12/2026, 24:25:30]   🛵 Bike: 9 min (9 min) | dist: 4.4 km
+[7/12/2026, 24:25:31] [12/40] C I T Road
+[7/12/2026, 24:25:40]   🚙 Car: 6 min (6 min) | dist: 2.6 km | traffic: Good
+[7/12/2026, 24:25:40]   🛵 Bike: 6 min (6 min) | dist: 2.6 km
+[7/12/2026, 24:25:41] [13/40] Sarat Bose Road
+[7/12/2026, 24:25:50]   🚙 Car: 10 min (10 min) | dist: 4.0 km | traffic: Good
+[7/12/2026, 24:25:50]   🛵 Bike: 9 min (9 min) | dist: 4.0 km
+[7/12/2026, 24:25:50] [14/40] S P Mukherjee Road
+[7/12/2026, 24:25:59]   🚙 Car: 36 min (36 min) | dist: 15.5 km | traffic: Good
+[7/12/2026, 24:25:59]   🛵 Bike: 34 min (34 min) | dist: 15.5 km
+[7/12/2026, 24:26:00] [15/40] Hazra Road / S P Mukherjee Road connector
+[7/12/2026, 24:26:09]   🚙 Car: 11 min (11 min) | dist: 4.6 km | traffic: Good
+[7/12/2026, 24:26:09]   🛵 Bike: 10 min (10 min) | dist: 4.6 km
+[7/12/2026, 24:26:10] [16/40] Gariahat Road / Rashbehari Avenue
+[7/12/2026, 24:26:18]   🚙 Car: 8 min (8 min) | dist: 2.9 km | traffic: Good
+[7/12/2026, 24:26:18]   🛵 Bike: 6 min (6 min) | dist: 2.9 km
+[7/12/2026, 24:26:19] [17/40] Chetla Road
+[7/12/2026, 24:26:28]   🚙 Car: 13 min (13 min) | dist: 3.7 km | traffic: Good
+[7/12/2026, 24:26:28]   🛵 Bike: 10 min (10 min) | dist: 3.7 km
+[7/12/2026, 24:26:29] [18/40] Tollygunge Road
+[7/12/2026, 24:26:38]   🚙 Car: 11 min (11 min) | dist: 3.9 km | traffic: Good
+[7/12/2026, 24:26:38]   🛵 Bike: 9 min (9 min) | dist: 3.9 km
+[7/12/2026, 24:26:39] [19/40] Prince Anwar Shah Rd
+[7/12/2026, 24:26:47]   🚙 Car: 15 min (15 min) | dist: 6.9 km | traffic: Good
+[7/12/2026, 24:26:47]   🛵 Bike: 15 min (15 min) | dist: 6.9 km
+[7/12/2026, 24:26:48] [20/40] Broadway Road
+[7/12/2026, 24:26:57]   🚙 Car: 2 min (2 min) | dist: 1.2 km | traffic: Good
+[7/12/2026, 24:26:57]   🛵 Bike: 2 min (2 min) | dist: 1.2 km
+[7/12/2026, 24:26:58] [21/40] Karunamoyee - Biswa Bangla Sarani
+[7/12/2026, 24:27:06]   🚙 Car: 8 min (8 min) | dist: 4.9 km | traffic: Good
+[7/12/2026, 24:27:06]   🛵 Bike: 8 min (8 min) | dist: 4.9 km
+[7/12/2026, 24:27:07] [22/40] 3rd Avenue
+[7/12/2026, 24:27:16]   🚙 Car: 10 min (10 min) | dist: 4.1 km | traffic: Good
+[7/12/2026, 24:27:16]   🛵 Bike: 9 min (9 min) | dist: 4.1 km
+[7/12/2026, 24:27:17] [23/40] Baishnabghata → Patuli
+[7/12/2026, 24:27:26]   🚙 Car: 3 min (3 min) | dist: 1.3 km | traffic: Good
+[7/12/2026, 24:27:26]   🛵 Bike: 3 min (3 min) | dist: 1.3 km
+[7/12/2026, 24:27:26] [24/40] Patuli → Baghajatin Canal Bridge
+[7/12/2026, 24:27:35]   🚙 Car: 2 min (2 min) | dist: 950 m | traffic: Good
+[7/12/2026, 24:27:35]   🛵 Bike: 2 min (2 min) | dist: 950 m
+[7/12/2026, 24:27:36] [25/40] Baghajatin Canal → Ajaynagar Crossing
+[7/12/2026, 24:27:45]   🚙 Car: 3 min (3 min) | dist: 1.2 km | traffic: Good
+[7/12/2026, 24:27:45]   🛵 Bike: 3 min (3 min) | dist: 1.2 km
+[7/12/2026, 24:27:45] [26/40] Ajaynagar → EM Bypass (Kalikapur)
+[7/12/2026, 24:27:54]   🚙 Car: 4 min (4 min) | dist: 1.7 km | traffic: Good
+[7/12/2026, 24:27:54]   🛵 Bike: 3 min (3 min) | dist: 1.7 km
+[7/12/2026, 24:27:55] [27/40] EM Bypass → Kasba Golpark
+[7/12/2026, 24:28:04]   🚙 Car: 2 min (2 min) | dist: 1.0 km | traffic: Good
+[7/12/2026, 24:28:04]   🛵 Bike: 2 min (2 min) | dist: 1.0 km
+[7/12/2026, 24:28:05] [28/40] Kasba Golpark → Parama (Traffic Barrack)
+[7/12/2026, 24:28:13]   🚙 Car: 6 min (6 min) | dist: 3.5 km | traffic: Good
+[7/12/2026, 24:28:13]   🛵 Bike: 6 min (6 min) | dist: 3.5 km
+[7/12/2026, 24:28:14] [29/40] Parama → Chingrighata
+[7/12/2026, 24:28:23]   🚙 Car: 4 min (4 min) | dist: 2.5 km | traffic: Good
+[7/12/2026, 24:28:23]   🛵 Bike: 4 min (4 min) | dist: 2.5 km
+[7/12/2026, 24:28:24] [30/40] Chingrighata → Sealdah
+[7/12/2026, 24:28:32]   🚙 Car: 9 min (9 min) | dist: 4.7 km | traffic: Good
+[7/12/2026, 24:28:32]   🛵 Bike: 9 min (9 min) | dist: 4.7 km
+[7/12/2026, 24:28:33] [31/40] Sealdah → Park Street
+[7/12/2026, 24:28:42]   🚙 Car: 6 min (6 min) | dist: 2.3 km | traffic: Good
+[7/12/2026, 24:28:42]   🛵 Bike: 5 min (5 min) | dist: 2.3 km
+[7/12/2026, 24:28:43] [32/40] Park Street → Parama (via EM Bypass)
+[7/12/2026, 24:28:52]   🚙 Car: 11 min (11 min) | dist: 4.3 km | traffic: Good
+[7/12/2026, 24:28:52]   🛵 Bike: 10 min (10 min) | dist: 4.3 km
+[7/12/2026, 24:28:52] [33/40] Park Street → Gariahat (Rashbehari)
+[7/12/2026, 24:29:01]   🚙 Car: 11 min (11 min) | dist: 4.2 km | traffic: Good
+[7/12/2026, 24:29:01]   🛵 Bike: 10 min (10 min) | dist: 4.2 km
+[7/12/2026, 24:29:02] [34/40] Gariahat → Kasba Golpark
+[7/12/2026, 24:29:11]   🚙 Car: 8 min (8 min) | dist: 4.0 km | traffic: Good
+[7/12/2026, 24:29:11]   🛵 Bike: 8 min (8 min) | dist: 4.0 km
+[7/12/2026, 24:29:12] [35/40] Gariahat → Jadavpur PS
+[7/12/2026, 24:29:21]   🚙 Car: 5 min (5 min) | dist: 1.9 km | traffic: Good
+[7/12/2026, 24:29:21]   🛵 Bike: 4 min (4 min) | dist: 1.9 km
+[7/12/2026, 24:29:21] [36/40] Jadavpur PS → EM Bypass (Kalikapur)
+[7/12/2026, 24:29:30]   🚙 Car: 6 min (6 min) | dist: 3.5 km | traffic: Good
+[7/12/2026, 24:29:30]   🛵 Bike: 7 min (7 min) | dist: 3.5 km
+[7/12/2026, 24:29:31] [37/40] Jadavpur PS → Jadavpur Sulekha
+[7/12/2026, 24:29:40]   🚙 Car: 3 min (3 min) | dist: 1.4 km | traffic: Good
+[7/12/2026, 24:29:40]   🛵 Bike: 2 min (2 min) | dist: 1.4 km
+[7/12/2026, 24:29:40] [38/40] Jadavpur Sulekha → Ajaynagar Crossing
+[7/12/2026, 24:29:49]   🚙 Car: 6 min (6 min) | dist: 3.0 km | traffic: Good
+[7/12/2026, 24:29:49]   🛵 Bike: 6 min (6 min) | dist: 3.0 km
+[7/12/2026, 24:29:50] [39/40] Jadavpur Sulekha → Baghajatin Station Rd
+[7/12/2026, 24:29:59]   🚙 Car: 2 min (2 min) | dist: 1.0 km | traffic: Good
+[7/12/2026, 24:29:59]   🛵 Bike: 2 min (2 min) | dist: 1.0 km
+[7/12/2026, 24:30:00] [40/40] Baghajatin → Baishnabghata (South)
+[7/12/2026, 24:30:09]   🚙 Car: 3 min (3 min) | dist: 1.4 km | traffic: Good
+[7/12/2026, 24:30:09]   🛵 Bike: 3 min (3 min) | dist: 1.4 km
+[7/12/2026, 24:30:10] 
+Session complete! Saving to Excel...
+[7/12/2026, 24:30:10] 📊 Excel saved (styled & formatted): /home/runner/work/kolkata-traffic-collection/kolkata-traffic-collection/output/excel/Kolkata_Traffic_Data_2026-12-07.xlsx
+[7/12/2026, 24:30:10] 
+🔍 Automatically triggering daily verification audit...
